@@ -1,7 +1,7 @@
 ## AI-DEV-PROJECT
 ### In a nutshell
 
-Title is work in progress. 
+> Title is work in progress. 
 
 Project is about connecting AI with SEO, which checks websites, identifies issues e.g. `missing meta description` and generates content based on, content on the website and  best practices for SEO.
 
