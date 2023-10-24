@@ -20,7 +20,7 @@ Project is currently hosted on **onrender**, which should be reconsidered moving
 - #### [onrender.com](https://onrender.com)
 
 
-> Since Svelte <img src='https://learn.svelte.dev/favicon.png' height='30'> is relatively new javascript framework I highly recommend going through the **[tutorial](https://learn.svelte.dev/tutorial/welcome-to-svelte)** to grasp the basics of the framework.
+> Since Svelte <img src='https://learn.svelte.dev/favicon.png' height='20'> is relatively new javascript framework I highly recommend going through the **[tutorial](https://learn.svelte.dev/tutorial/welcome-to-svelte)** to grasp the basics of the framework.
 
 
 ## Design
