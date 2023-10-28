@@ -50,6 +50,7 @@ We have utilized [Crawlee](https://crawlee.dev) for crawling.
 
 Workflow is currently **not** automated, except onRender deploy process.
 
+Please refer to our [Getting Started](https://github.com/impeterk/ai-dev-project/wiki/Getting-started) guide and follow the instructions, to start.
 
 ## Testing
 
