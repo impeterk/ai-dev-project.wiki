@@ -17,9 +17,13 @@ If your version is lower then required version, please refer to this [guide](htt
 
 To start working on the project on your local machine, simply clone the repository into your desired location
 ### 1. clone 
+there are multiple options: 
+- CLI
 ``` bash
 git clone https://github.com/impeterk/ai-dev-project [optional-path-to-desired-folder] 
 ```
+
+- Desktop Application
 If you do not feel comfortable with CLI, you can use official [Desktop application](https://desktop.github.com/) from Github.
 
 After the repository is cloned
